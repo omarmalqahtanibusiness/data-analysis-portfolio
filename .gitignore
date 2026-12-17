@@ -1,0 +1,6 @@
+# Raw store data is large; download it from UCI (see online-store/README.md)
+online-store/data/
+*.zip
+*.xlsx
+__pycache__/
+.ipynb_checkpoints/

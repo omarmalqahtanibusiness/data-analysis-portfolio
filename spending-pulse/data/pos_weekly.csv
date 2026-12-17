@@ -1,0 +1,601 @@
+week_start,level,name,parent,transactions_k,value_k_sar,source
+2026-08-23,city,Abha,,3672,215221,Weekly POS report as of 2026-09-19
+2026-08-23,city,Al-Khobar,,5055,437396,Weekly POS report as of 2026-09-19
+2026-08-23,city,Buraidah,,5633,392099,Weekly POS report as of 2026-09-19
+2026-08-23,city,Dammam,,9977,764041,Weekly POS report as of 2026-09-19
+2026-08-23,city,Jeddah,,28191,2113142,Weekly POS report as of 2026-09-19
+2026-08-23,city,Madinah,,9646,618065,Weekly POS report as of 2026-09-19
+2026-08-23,city,Makkah,,9678,626142,Weekly POS report as of 2026-09-19
+2026-08-23,city,Riyadh,,83537,5498452,Weekly POS report as of 2026-09-19
+2026-08-23,city,Tabuk,,4960,284579,Weekly POS report as of 2026-09-19
+2026-08-23,sector,"Apparel, Clothing & Accessories",,11643,1414110,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Bakeries & Pastries,,6232,246271,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Construction & Building Materials,,3027,393608,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Education,,322,1095998,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Electronic & Electric Devices,,2111,196854,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Food & Beverages,,59134,2585016,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Furniture & Home Supplies,,2678,430019,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Gas Stations,,18958,1072702,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Health,,10057,894237,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Hotels,,866,282808,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Jewelry,,283,275619,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Laundry Services,,3113,63641,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Others,,42809,2363093,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Professional & Business Services,,16056,872810,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Public Utilities & Services,,862,59372,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Recreation & Culture,,4758,432828,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Restaurants & Cafés,,59663,1778998,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Telecommunication,,5411,208280,Weekly POS report as of 2026-09-19
+2026-08-23,sector,Transportation,,7401,1133137,Weekly POS report as of 2026-09-19
+2026-08-23,sub_activity,Airlines,Transportation,181,47912,Weekly POS report as of 2026-09-19
+2026-08-23,sub_activity,Auto & Equipment Rentals,Transportation,257,65952,Weekly POS report as of 2026-09-19
+2026-08-23,sub_activity,Books & Stationery,Recreation & Culture,1928,199735,Weekly POS report as of 2026-09-19
+2026-08-23,sub_activity,Freight Transport & Postal & Courier Services,Transportation,348,60080,Weekly POS report as of 2026-09-19
+2026-08-23,sub_activity,Maintenance & Repair of Vehicles,Transportation,3081,282049,Weekly POS report as of 2026-09-19
+2026-08-23,sub_activity,Medical Services,Health,3354,505161,Weekly POS report as of 2026-09-19
+2026-08-23,sub_activity,Others (Transportation),Transportation,1141,112873,Weekly POS report as of 2026-09-19
+2026-08-23,sub_activity,Personal Care,Health,3100,148057,Weekly POS report as of 2026-09-19
+2026-08-23,sub_activity,Pharmacies & Medical Supplies,Health,3604,241018,Weekly POS report as of 2026-09-19
+2026-08-23,sub_activity,Recreation,Recreation & Culture,2831,233094,Weekly POS report as of 2026-09-19
+2026-08-23,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2392,564271,Weekly POS report as of 2026-09-19
+2026-08-23,total,Total,,255384,15799402,Weekly POS report as of 2026-09-19
+2026-08-30,city,Abha,,3627,199180,Weekly POS report as of 2026-09-19
+2026-08-30,city,Al-Khobar,,5302,427123,Weekly POS report as of 2026-09-19
+2026-08-30,city,Buraidah,,5916,403310,Weekly POS report as of 2026-09-19
+2026-08-30,city,Dammam,,10537,762417,Weekly POS report as of 2026-09-19
+2026-08-30,city,Jeddah,,29675,2142310,Weekly POS report as of 2026-09-19
+2026-08-30,city,Madinah,,9912,592464,Weekly POS report as of 2026-09-19
+2026-08-30,city,Makkah,,10212,614196,Weekly POS report as of 2026-09-19
+2026-08-30,city,Riyadh,,88200,5532738,Weekly POS report as of 2026-09-19
+2026-08-30,city,Tabuk,,5228,284302,Weekly POS report as of 2026-09-19
+2026-08-30,sector,"Apparel, Clothing & Accessories",,11172,1278408,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Bakeries & Pastries,,6638,266421,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Construction & Building Materials,,3271,412587,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Education,,328,755968,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Electronic & Electric Devices,,2278,207232,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Food & Beverages,,62293,2686248,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Furniture & Home Supplies,,2843,448963,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Gas Stations,,19403,1102355,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Health,,10718,964710,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Hotels,,852,287023,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Jewelry,,329,345607,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Laundry Services,,3346,65590,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Others,,44629,2420078,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Professional & Business Services,,16966,906104,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Public Utilities & Services,,933,63182,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Recreation & Culture,,5323,437899,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Restaurants & Cafés,,62727,1812899,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Telecommunication,,5811,223934,Weekly POS report as of 2026-09-19
+2026-08-30,sector,Transportation,,7889,1151091,Weekly POS report as of 2026-09-19
+2026-08-30,sub_activity,Airlines,Transportation,192,48903,Weekly POS report as of 2026-09-19
+2026-08-30,sub_activity,Auto & Equipment Rentals,Transportation,275,69829,Weekly POS report as of 2026-09-19
+2026-08-30,sub_activity,Books & Stationery,Recreation & Culture,2404,182489,Weekly POS report as of 2026-09-19
+2026-08-30,sub_activity,Freight Transport & Postal & Courier Services,Transportation,338,49268,Weekly POS report as of 2026-09-19
+2026-08-30,sub_activity,Maintenance & Repair of Vehicles,Transportation,3283,294288,Weekly POS report as of 2026-09-19
+2026-08-30,sub_activity,Medical Services,Health,3739,566486,Weekly POS report as of 2026-09-19
+2026-08-30,sub_activity,Others (Transportation),Transportation,1230,110895,Weekly POS report as of 2026-09-19
+2026-08-30,sub_activity,Personal Care,Health,3110,147948,Weekly POS report as of 2026-09-19
+2026-08-30,sub_activity,Pharmacies & Medical Supplies,Health,3869,250276,Weekly POS report as of 2026-09-19
+2026-08-30,sub_activity,Recreation,Recreation & Culture,2919,255411,Weekly POS report as of 2026-09-19
+2026-08-30,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2570,577909,Weekly POS report as of 2026-09-19
+2026-08-30,total,Total,,267750,15836298,Weekly POS report as of 2026-09-19
+2026-09-06,city,Abha,,3300,167186,Weekly POS report as of 2026-09-19
+2026-09-06,city,Al-Khobar,,5150,384685,Weekly POS report as of 2026-09-19
+2026-09-06,city,Buraidah,,5673,349392,Weekly POS report as of 2026-09-19
+2026-09-06,city,Dammam,,10156,689961,Weekly POS report as of 2026-09-19
+2026-09-06,city,Jeddah,,28537,1887713,Weekly POS report as of 2026-09-19
+2026-09-06,city,Madinah,,9457,519346,Weekly POS report as of 2026-09-19
+2026-09-06,city,Makkah,,9714,535599,Weekly POS report as of 2026-09-19
+2026-09-06,city,Riyadh,,84810,4869655,Weekly POS report as of 2026-09-19
+2026-09-06,city,Tabuk,,4904,233637,Weekly POS report as of 2026-09-19
+2026-09-06,sector,"Apparel, Clothing & Accessories",,9899,1098317,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Bakeries & Pastries,,6353,238277,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Construction & Building Materials,,3150,402066,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Education,,253,316152,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Electronic & Electric Devices,,2104,193686,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Food & Beverages,,59789,2279933,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Furniture & Home Supplies,,2658,452366,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Gas Stations,,18849,1054534,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Health,,10357,918325,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Hotels,,792,255048,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Jewelry,,304,317689,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Laundry Services,,3072,54706,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Others,,42424,2085354,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Professional & Business Services,,16239,818966,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Public Utilities & Services,,888,57218,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Recreation & Culture,,4618,367994,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Restaurants & Cafés,,60539,1690835,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Telecommunication,,5489,183690,Weekly POS report as of 2026-09-19
+2026-09-06,sector,Transportation,,7132,1005220,Weekly POS report as of 2026-09-19
+2026-09-06,sub_activity,Airlines,Transportation,183,46100,Weekly POS report as of 2026-09-19
+2026-09-06,sub_activity,Auto & Equipment Rentals,Transportation,254,59248,Weekly POS report as of 2026-09-19
+2026-09-06,sub_activity,Books & Stationery,Recreation & Culture,1972,138933,Weekly POS report as of 2026-09-19
+2026-09-06,sub_activity,Freight Transport & Postal & Courier Services,Transportation,300,35626,Weekly POS report as of 2026-09-19
+2026-09-06,sub_activity,Maintenance & Repair of Vehicles,Transportation,2960,259430,Weekly POS report as of 2026-09-19
+2026-09-06,sub_activity,Medical Services,Health,3734,557940,Weekly POS report as of 2026-09-19
+2026-09-06,sub_activity,Others (Transportation),Transportation,1107,87368,Weekly POS report as of 2026-09-19
+2026-09-06,sub_activity,Personal Care,Health,2874,133262,Weekly POS report as of 2026-09-19
+2026-09-06,sub_activity,Pharmacies & Medical Supplies,Health,3750,227123,Weekly POS report as of 2026-09-19
+2026-09-06,sub_activity,Recreation,Recreation & Culture,2646,229062,Weekly POS report as of 2026-09-19
+2026-09-06,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2327,517449,Weekly POS report as of 2026-09-19
+2026-09-06,total,Total,,254909,13790379,Weekly POS report as of 2026-09-19
+2026-09-13,city,Abha,,2977,151914,Weekly POS report as of 2026-09-19
+2026-09-13,city,Al-Khobar,,5002,381919,Weekly POS report as of 2026-09-19
+2026-09-13,city,Buraidah,,5397,325183,Weekly POS report as of 2026-09-19
+2026-09-13,city,Dammam,,9777,663956,Weekly POS report as of 2026-09-19
+2026-09-13,city,Jeddah,,27195,1770522,Weekly POS report as of 2026-09-19
+2026-09-13,city,Madinah,,8976,487316,Weekly POS report as of 2026-09-19
+2026-09-13,city,Makkah,,9215,508023,Weekly POS report as of 2026-09-19
+2026-09-13,city,Riyadh,,81326,4660936,Weekly POS report as of 2026-09-19
+2026-09-13,city,Tabuk,,4625,212367,Weekly POS report as of 2026-09-19
+2026-09-13,sector,"Apparel, Clothing & Accessories",,9448,1060683,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Bakeries & Pastries,,6034,220975,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Construction & Building Materials,,3008,407309,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Education,,212,180694,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Electronic & Electric Devices,,2007,203451,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Food & Beverages,,56975,2074354,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Furniture & Home Supplies,,2552,503797,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Gas Stations,,17825,978702,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Health,,9819,881986,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Hotels,,739,257882,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Jewelry,,289,325602,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Laundry Services,,2797,47989,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Others,,39929,1923270,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Professional & Business Services,,15311,763438,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Public Utilities & Services,,842,54758,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Recreation & Culture,,3987,327663,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Restaurants & Cafés,,57514,1578215,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Telecommunication,,5169,169880,Weekly POS report as of 2026-09-19
+2026-09-13,sector,Transportation,,6641,961349,Weekly POS report as of 2026-09-19
+2026-09-13,sub_activity,Airlines,Transportation,174,42189,Weekly POS report as of 2026-09-19
+2026-09-13,sub_activity,Auto & Equipment Rentals,Transportation,238,57199,Weekly POS report as of 2026-09-19
+2026-09-13,sub_activity,Books & Stationery,Recreation & Culture,1562,113306,Weekly POS report as of 2026-09-19
+2026-09-13,sub_activity,Freight Transport & Postal & Courier Services,Transportation,283,30656,Weekly POS report as of 2026-09-19
+2026-09-13,sub_activity,Maintenance & Repair of Vehicles,Transportation,2741,238299,Weekly POS report as of 2026-09-19
+2026-09-13,sub_activity,Medical Services,Health,3627,550537,Weekly POS report as of 2026-09-19
+2026-09-13,sub_activity,Others (Transportation),Transportation,1062,84688,Weekly POS report as of 2026-09-19
+2026-09-13,sub_activity,Personal Care,Health,2644,122039,Weekly POS report as of 2026-09-19
+2026-09-13,sub_activity,Pharmacies & Medical Supplies,Health,3548,209411,Weekly POS report as of 2026-09-19
+2026-09-13,sub_activity,Recreation,Recreation & Culture,2425,214357,Weekly POS report as of 2026-09-19
+2026-09-13,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2143,508319,Weekly POS report as of 2026-09-19
+2026-09-13,total,Total,,241097,12921997,Weekly POS report as of 2026-09-19
+2026-09-20,city,Abha,,2955,151347,Weekly POS report as of 2026-10-17
+2026-09-20,city,Al-Khobar,,5152,397754,Weekly POS report as of 2026-10-17
+2026-09-20,city,Buraidah,,5613,346262,Weekly POS report as of 2026-10-17
+2026-09-20,city,Dammam,,9780,677695,Weekly POS report as of 2026-10-17
+2026-09-20,city,Jeddah,,27635,1845958,Weekly POS report as of 2026-10-17
+2026-09-20,city,Madinah,,9434,536031,Weekly POS report as of 2026-10-17
+2026-09-20,city,Makkah,,9546,550649,Weekly POS report as of 2026-10-17
+2026-09-20,city,Riyadh,,80875,4686489,Weekly POS report as of 2026-10-17
+2026-09-20,city,Tabuk,,4506,212855,Weekly POS report as of 2026-10-17
+2026-09-20,sector,"Apparel, Clothing & Accessories",,10607,1180651,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Bakeries & Pastries,,6284,246970,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Construction & Building Materials,,2949,393759,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Education,,138,87556,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Electronic & Electric Devices,,2051,206556,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Food & Beverages,,56229,2113449,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Furniture & Home Supplies,,2778,576607,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Gas Stations,,18192,992756,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Health,,9730,865290,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Hotels,,898,311146,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Jewelry,,344,341207,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Laundry Services,,2890,49202,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Others,,40118,1974559,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Professional & Business Services,,14782,717200,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Public Utilities & Services,,869,55121,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Recreation & Culture,,3815,373629,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Restaurants & Cafés,,58732,1758700,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Telecommunication,,5235,181814,Weekly POS report as of 2026-10-17
+2026-09-20,sector,Transportation,,6948,946678,Weekly POS report as of 2026-10-17
+2026-09-20,sub_activity,Airlines,Transportation,182,35892,Weekly POS report as of 2026-10-17
+2026-09-20,sub_activity,Auto & Equipment Rentals,Transportation,257,60516,Weekly POS report as of 2026-10-17
+2026-09-20,sub_activity,Books & Stationery,Recreation & Culture,1097,119658,Weekly POS report as of 2026-10-17
+2026-09-20,sub_activity,Freight Transport & Postal & Courier Services,Transportation,282,31020,Weekly POS report as of 2026-10-17
+2026-09-20,sub_activity,Maintenance & Repair of Vehicles,Transportation,2972,248884,Weekly POS report as of 2026-10-17
+2026-09-20,sub_activity,Medical Services,Health,3393,523032,Weekly POS report as of 2026-10-17
+2026-09-20,sub_activity,Others (Transportation),Transportation,1044,79497,Weekly POS report as of 2026-10-17
+2026-09-20,sub_activity,Personal Care,Health,2892,138447,Weekly POS report as of 2026-10-17
+2026-09-20,sub_activity,Pharmacies & Medical Supplies,Health,3444,203811,Weekly POS report as of 2026-10-17
+2026-09-20,sub_activity,Recreation,Recreation & Culture,2718,253971,Weekly POS report as of 2026-10-17
+2026-09-20,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2212,490869,Weekly POS report as of 2026-10-17
+2026-09-20,total,Total,,243589,13372850,Weekly POS report as of 2026-10-17
+2026-09-27,city,Abha,,3431,198565,Weekly POS report as of 2026-10-17
+2026-09-27,city,Al-Khobar,,5347,448773,Weekly POS report as of 2026-10-17
+2026-09-27,city,Buraidah,,6035,413919,Weekly POS report as of 2026-10-17
+2026-09-27,city,Dammam,,10718,795335,Weekly POS report as of 2026-10-17
+2026-09-27,city,Jeddah,,30169,2126149,Weekly POS report as of 2026-10-17
+2026-09-27,city,Madinah,,10338,630668,Weekly POS report as of 2026-10-17
+2026-09-27,city,Makkah,,10449,634702,Weekly POS report as of 2026-10-17
+2026-09-27,city,Riyadh,,90012,5623825,Weekly POS report as of 2026-10-17
+2026-09-27,city,Tabuk,,5514,316816,Weekly POS report as of 2026-10-17
+2026-09-27,sector,"Apparel, Clothing & Accessories",,11383,1305579,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Bakeries & Pastries,,6857,286759,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Construction & Building Materials,,3470,461616,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Education,,234,212565,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Electronic & Electric Devices,,2401,229619,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Food & Beverages,,63657,2979823,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Furniture & Home Supplies,,3145,589510,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Gas Stations,,19838,1152512,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Health,,11599,1085263,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Hotels,,852,280547,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Jewelry,,447,489785,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Laundry Services,,3480,73691,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Others,,45301,2556934,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Professional & Business Services,,16751,905642,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Public Utilities & Services,,1076,73362,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Recreation & Culture,,4623,441866,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Restaurants & Cafés,,64348,1893522,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Telecommunication,,6207,278690,Weekly POS report as of 2026-10-17
+2026-09-27,sector,Transportation,,8256,1210071,Weekly POS report as of 2026-10-17
+2026-09-27,sub_activity,Airlines,Transportation,194,44965,Weekly POS report as of 2026-10-17
+2026-09-27,sub_activity,Auto & Equipment Rentals,Transportation,287,76355,Weekly POS report as of 2026-10-17
+2026-09-27,sub_activity,Books & Stationery,Recreation & Culture,1652,135296,Weekly POS report as of 2026-10-17
+2026-09-27,sub_activity,Freight Transport & Postal & Courier Services,Transportation,351,46487,Weekly POS report as of 2026-10-17
+2026-09-27,sub_activity,Maintenance & Repair of Vehicles,Transportation,3465,310345,Weekly POS report as of 2026-10-17
+2026-09-27,sub_activity,Medical Services,Health,4104,643324,Weekly POS report as of 2026-10-17
+2026-09-27,sub_activity,Others (Transportation),Transportation,1228,108703,Weekly POS report as of 2026-10-17
+2026-09-27,sub_activity,Personal Care,Health,3306,161057,Weekly POS report as of 2026-10-17
+2026-09-27,sub_activity,Pharmacies & Medical Supplies,Health,4190,280882,Weekly POS report as of 2026-10-17
+2026-09-27,sub_activity,Recreation,Recreation & Culture,2971,306570,Weekly POS report as of 2026-10-17
+2026-09-27,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2731,623217,Weekly POS report as of 2026-10-17
+2026-09-27,total,Total,,273924,16507357,Weekly POS report as of 2026-10-17
+2026-10-04,city,Abha,,3156,158134,Weekly POS report as of 2026-10-17
+2026-10-04,city,Al-Khobar,,5154,382749,Weekly POS report as of 2026-10-17
+2026-10-04,city,Buraidah,,5586,338115,Weekly POS report as of 2026-10-17
+2026-10-04,city,Dammam,,10152,683707,Weekly POS report as of 2026-10-17
+2026-10-04,city,Jeddah,,28239,1803595,Weekly POS report as of 2026-10-17
+2026-10-04,city,Madinah,,9416,518641,Weekly POS report as of 2026-10-17
+2026-10-04,city,Makkah,,9693,538748,Weekly POS report as of 2026-10-17
+2026-10-04,city,Riyadh,,85706,4815709,Weekly POS report as of 2026-10-17
+2026-10-04,city,Tabuk,,4795,225600,Weekly POS report as of 2026-10-17
+2026-10-04,sector,"Apparel, Clothing & Accessories",,9423,1025612,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Bakeries & Pastries,,6375,244991,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Construction & Building Materials,,3265,402500,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Education,,221,169886,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Electronic & Electric Devices,,2166,189035,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Food & Beverages,,59561,2295964,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Furniture & Home Supplies,,2791,420843,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Gas Stations,,18342,1031997,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Health,,10371,882164,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Hotels,,803,271001,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Jewelry,,383,428976,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Laundry Services,,3100,55474,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Others,,41742,2066658,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Professional & Business Services,,15525,756503,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Public Utilities & Services,,967,62557,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Recreation & Culture,,4477,338517,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Restaurants & Cafés,,61178,1706462,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Telecommunication,,5446,210301,Weekly POS report as of 2026-10-17
+2026-10-04,sector,Transportation,,7223,966217,Weekly POS report as of 2026-10-17
+2026-10-04,sub_activity,Airlines,Transportation,183,40065,Weekly POS report as of 2026-10-17
+2026-10-04,sub_activity,Auto & Equipment Rentals,Transportation,256,64442,Weekly POS report as of 2026-10-17
+2026-10-04,sub_activity,Books & Stationery,Recreation & Culture,1828,119075,Weekly POS report as of 2026-10-17
+2026-10-04,sub_activity,Freight Transport & Postal & Courier Services,Transportation,304,35271,Weekly POS report as of 2026-10-17
+2026-10-04,sub_activity,Maintenance & Repair of Vehicles,Transportation,3002,258205,Weekly POS report as of 2026-10-17
+2026-10-04,sub_activity,Medical Services,Health,3820,533054,Weekly POS report as of 2026-10-17
+2026-10-04,sub_activity,Others (Transportation),Transportation,1126,86930,Weekly POS report as of 2026-10-17
+2026-10-04,sub_activity,Personal Care,Health,2887,132123,Weekly POS report as of 2026-10-17
+2026-10-04,sub_activity,Pharmacies & Medical Supplies,Health,3665,216986,Weekly POS report as of 2026-10-17
+2026-10-04,sub_activity,Recreation,Recreation & Culture,2648,219442,Weekly POS report as of 2026-10-17
+2026-10-04,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2352,481304,Weekly POS report as of 2026-10-17
+2026-10-04,total,Total,,253359,13525658,Weekly POS report as of 2026-10-17
+2026-10-11,city,Abha,,3058,148527,Weekly POS report as of 2026-10-17
+2026-10-11,city,Al-Khobar,,5017,350170,Weekly POS report as of 2026-10-17
+2026-10-11,city,Buraidah,,5589,328252,Weekly POS report as of 2026-10-17
+2026-10-11,city,Dammam,,9864,639853,Weekly POS report as of 2026-10-17
+2026-10-11,city,Jeddah,,27469,1673441,Weekly POS report as of 2026-10-17
+2026-10-11,city,Madinah,,9315,495543,Weekly POS report as of 2026-10-17
+2026-10-11,city,Makkah,,9516,503251,Weekly POS report as of 2026-10-17
+2026-10-11,city,Riyadh,,81601,4411857,Weekly POS report as of 2026-10-17
+2026-10-11,city,Tabuk,,4723,214657,Weekly POS report as of 2026-10-17
+2026-10-11,sector,"Apparel, Clothing & Accessories",,8708,910857,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Bakeries & Pastries,,6297,229882,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Construction & Building Materials,,3211,389417,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Education,,168,83460,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Electronic & Electric Devices,,2058,172699,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Food & Beverages,,59142,2220656,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Furniture & Home Supplies,,2636,384112,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Gas Stations,,17970,998206,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Health,,10101,823287,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Hotels,,718,222981,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Jewelry,,334,357516,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Laundry Services,,2902,50776,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Others,,40160,1901852,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Professional & Business Services,,15037,733393,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Public Utilities & Services,,958,60994,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Recreation & Culture,,4123,301069,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Restaurants & Cafés,,59563,1646243,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Telecommunication,,5404,193536,Weekly POS report as of 2026-10-17
+2026-10-11,sector,Transportation,,6933,921869,Weekly POS report as of 2026-10-17
+2026-10-11,sub_activity,Airlines,Transportation,165,28171,Weekly POS report as of 2026-10-17
+2026-10-11,sub_activity,Auto & Equipment Rentals,Transportation,236,63245,Weekly POS report as of 2026-10-17
+2026-10-11,sub_activity,Books & Stationery,Recreation & Culture,1600,102290,Weekly POS report as of 2026-10-17
+2026-10-11,sub_activity,Freight Transport & Postal & Courier Services,Transportation,286,28634,Weekly POS report as of 2026-10-17
+2026-10-11,sub_activity,Maintenance & Repair of Vehicles,Transportation,2934,245999,Weekly POS report as of 2026-10-17
+2026-10-11,sub_activity,Medical Services,Health,3689,491758,Weekly POS report as of 2026-10-17
+2026-10-11,sub_activity,Others (Transportation),Transportation,1029,81209,Weekly POS report as of 2026-10-17
+2026-10-11,sub_activity,Personal Care,Health,2808,121104,Weekly POS report as of 2026-10-17
+2026-10-11,sub_activity,Pharmacies & Medical Supplies,Health,3603,210425,Weekly POS report as of 2026-10-17
+2026-10-11,sub_activity,Recreation,Recreation & Culture,2523,198779,Weekly POS report as of 2026-10-17
+2026-10-11,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2283,474610,Weekly POS report as of 2026-10-17
+2026-10-11,total,Total,,246421,12602805,Weekly POS report as of 2026-10-17
+2026-10-18,city,Abha,,2715,133731,Weekly POS report as of 2026-11-14
+2026-10-18,city,Al-Khobar,,4858,343985,Weekly POS report as of 2026-11-14
+2026-10-18,city,Buraidah,,5325,317354,Weekly POS report as of 2026-11-14
+2026-10-18,city,Dammam,,9350,601498,Weekly POS report as of 2026-11-14
+2026-10-18,city,Jeddah,,26145,1599690,Weekly POS report as of 2026-11-14
+2026-10-18,city,Madinah,,8700,468174,Weekly POS report as of 2026-11-14
+2026-10-18,city,Makkah,,8855,468188,Weekly POS report as of 2026-11-14
+2026-10-18,city,Riyadh,,77573,4209185,Weekly POS report as of 2026-11-14
+2026-10-18,city,Tabuk,,4219,190943,Weekly POS report as of 2026-11-14
+2026-10-18,sector,"Apparel, Clothing & Accessories",,8014,875298,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Bakeries & Pastries,,5878,212270,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Construction & Building Materials,,2966,382174,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Education,,144,68029,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Electronic & Electric Devices,,1895,164667,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Food & Beverages,,55305,2007755,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Furniture & Home Supplies,,2399,365026,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Gas Stations,,16944,922510,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Health,,9164,765888,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Hotels,,724,221609,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Jewelry,,331,427605,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Laundry Services,,2497,43733,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Others,,37180,1759320,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Professional & Business Services,,13851,642829,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Public Utilities & Services,,873,55355,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Recreation & Culture,,3398,273173,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Restaurants & Cafés,,56165,1570216,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Telecommunication,,5137,187900,Weekly POS report as of 2026-11-14
+2026-10-18,sector,Transportation,,6250,834488,Weekly POS report as of 2026-11-14
+2026-10-18,sub_activity,Airlines,Transportation,157,28026,Weekly POS report as of 2026-11-14
+2026-10-18,sub_activity,Auto & Equipment Rentals,Transportation,218,50723,Weekly POS report as of 2026-11-14
+2026-10-18,sub_activity,Books & Stationery,Recreation & Culture,1041,88784,Weekly POS report as of 2026-11-14
+2026-10-18,sub_activity,Freight Transport & Postal & Courier Services,Transportation,279,27036,Weekly POS report as of 2026-11-14
+2026-10-18,sub_activity,Maintenance & Repair of Vehicles,Transportation,2588,223392,Weekly POS report as of 2026-11-14
+2026-10-18,sub_activity,Medical Services,Health,3416,467003,Weekly POS report as of 2026-11-14
+2026-10-18,sub_activity,Others (Transportation),Transportation,959,74417,Weekly POS report as of 2026-11-14
+2026-10-18,sub_activity,Personal Care,Health,2517,113810,Weekly POS report as of 2026-11-14
+2026-10-18,sub_activity,Pharmacies & Medical Supplies,Health,3231,185075,Weekly POS report as of 2026-11-14
+2026-10-18,sub_activity,Recreation,Recreation & Culture,2356,184389,Weekly POS report as of 2026-11-14
+2026-10-18,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2048,430893,Weekly POS report as of 2026-11-14
+2026-10-18,total,Total,,229116,11779845,Weekly POS report as of 2026-11-14
+2026-10-25,city,Abha,,3182,177959,Weekly POS report as of 2026-11-14
+2026-10-25,city,Al-Khobar,,5393,427706,Weekly POS report as of 2026-11-14
+2026-10-25,city,Buraidah,,6049,405717,Weekly POS report as of 2026-11-14
+2026-10-25,city,Dammam,,10485,747860,Weekly POS report as of 2026-11-14
+2026-10-25,city,Jeddah,,29213,1971440,Weekly POS report as of 2026-11-14
+2026-10-25,city,Madinah,,10074,611922,Weekly POS report as of 2026-11-14
+2026-10-25,city,Makkah,,10077,586901,Weekly POS report as of 2026-11-14
+2026-10-25,city,Riyadh,,88082,5326611,Weekly POS report as of 2026-11-14
+2026-10-25,city,Tabuk,,5217,291455,Weekly POS report as of 2026-11-14
+2026-10-25,sector,"Apparel, Clothing & Accessories",,11121,1290339,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Bakeries & Pastries,,6787,274974,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Construction & Building Materials,,3498,438041,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Education,,187,123448,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Electronic & Electric Devices,,2189,199872,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Food & Beverages,,62833,2802897,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Furniture & Home Supplies,,3055,485384,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Gas Stations,,19286,1107545,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Health,,11078,961192,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Hotels,,805,237839,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Jewelry,,448,619645,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Laundry Services,,3234,66560,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Others,,42585,2312116,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Professional & Business Services,,14746,745243,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Public Utilities & Services,,1115,73261,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Recreation & Culture,,4333,369457,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Restaurants & Cafés,,63634,1899850,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Telecommunication,,6034,302003,Weekly POS report as of 2026-11-14
+2026-10-25,sector,Transportation,,7961,1101715,Weekly POS report as of 2026-11-14
+2026-10-25,sub_activity,Airlines,Transportation,171,31172,Weekly POS report as of 2026-11-14
+2026-10-25,sub_activity,Auto & Equipment Rentals,Transportation,272,72751,Weekly POS report as of 2026-11-14
+2026-10-25,sub_activity,Books & Stationery,Recreation & Culture,1404,113397,Weekly POS report as of 2026-11-14
+2026-10-25,sub_activity,Freight Transport & Postal & Courier Services,Transportation,361,41854,Weekly POS report as of 2026-11-14
+2026-10-25,sub_activity,Maintenance & Repair of Vehicles,Transportation,3319,289969,Weekly POS report as of 2026-11-14
+2026-10-25,sub_activity,Medical Services,Health,3859,545052,Weekly POS report as of 2026-11-14
+2026-10-25,sub_activity,Others (Transportation),Transportation,1134,100755,Weekly POS report as of 2026-11-14
+2026-10-25,sub_activity,Personal Care,Health,3294,156342,Weekly POS report as of 2026-11-14
+2026-10-25,sub_activity,Pharmacies & Medical Supplies,Health,3925,259798,Weekly POS report as of 2026-11-14
+2026-10-25,sub_activity,Recreation,Recreation & Culture,2929,256060,Weekly POS report as of 2026-11-14
+2026-10-25,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2705,565213,Weekly POS report as of 2026-11-14
+2026-10-25,total,Total,,264928,15411380,Weekly POS report as of 2026-11-14
+2026-11-01,city,Abha,,3132,171757,Weekly POS report as of 2026-11-14
+2026-11-01,city,Al-Khobar,,5442,413225,Weekly POS report as of 2026-11-14
+2026-11-01,city,Buraidah,,6045,395114,Weekly POS report as of 2026-11-14
+2026-11-01,city,Dammam,,10609,742380,Weekly POS report as of 2026-11-14
+2026-11-01,city,Jeddah,,28981,1935122,Weekly POS report as of 2026-11-14
+2026-11-01,city,Madinah,,10120,593646,Weekly POS report as of 2026-11-14
+2026-11-01,city,Makkah,,10201,573605,Weekly POS report as of 2026-11-14
+2026-11-01,city,Riyadh,,88795,5275835,Weekly POS report as of 2026-11-14
+2026-11-01,city,Tabuk,,5025,271473,Weekly POS report as of 2026-11-14
+2026-11-01,sector,"Apparel, Clothing & Accessories",,11672,1283312,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Bakeries & Pastries,,7127,284681,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Construction & Building Materials,,3771,469827,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Education,,185,137722,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Electronic & Electric Devices,,2184,206318,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Food & Beverages,,63870,2715913,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Furniture & Home Supplies,,3378,513511,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Gas Stations,,18325,1045851,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Health,,10994,937858,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Hotels,,792,231502,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Jewelry,,467,643698,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Laundry Services,,3204,64014,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Others,,41657,2164563,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Professional & Business Services,,13197,624199,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Public Utilities & Services,,1344,87555,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Recreation & Culture,,4540,372825,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Restaurants & Cafés,,64212,1888687,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Telecommunication,,5994,309309,Weekly POS report as of 2026-11-14
+2026-11-01,sector,Transportation,,7936,1050272,Weekly POS report as of 2026-11-14
+2026-11-01,sub_activity,Airlines,Transportation,179,33833,Weekly POS report as of 2026-11-14
+2026-11-01,sub_activity,Auto & Equipment Rentals,Transportation,266,61305,Weekly POS report as of 2026-11-14
+2026-11-01,sub_activity,Books & Stationery,Recreation & Culture,1532,117943,Weekly POS report as of 2026-11-14
+2026-11-01,sub_activity,Freight Transport & Postal & Courier Services,Transportation,371,42923,Weekly POS report as of 2026-11-14
+2026-11-01,sub_activity,Maintenance & Repair of Vehicles,Transportation,3193,273710,Weekly POS report as of 2026-11-14
+2026-11-01,sub_activity,Medical Services,Health,3882,540370,Weekly POS report as of 2026-11-14
+2026-11-01,sub_activity,Others (Transportation),Transportation,1119,94076,Weekly POS report as of 2026-11-14
+2026-11-01,sub_activity,Personal Care,Health,3125,147347,Weekly POS report as of 2026-11-14
+2026-11-01,sub_activity,Pharmacies & Medical Supplies,Health,3986,250141,Weekly POS report as of 2026-11-14
+2026-11-01,sub_activity,Recreation,Recreation & Culture,3008,254882,Weekly POS report as of 2026-11-14
+2026-11-01,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2809,544424,Weekly POS report as of 2026-11-14
+2026-11-01,total,Total,,264850,15031617,Weekly POS report as of 2026-11-14
+2026-11-08,city,Abha,,3118,160424,Weekly POS report as of 2026-11-14
+2026-11-08,city,Al-Khobar,,5343,398246,Weekly POS report as of 2026-11-14
+2026-11-08,city,Buraidah,,5885,385131,Weekly POS report as of 2026-11-14
+2026-11-08,city,Dammam,,10300,702280,Weekly POS report as of 2026-11-14
+2026-11-08,city,Jeddah,,28748,1830536,Weekly POS report as of 2026-11-14
+2026-11-08,city,Madinah,,9779,561607,Weekly POS report as of 2026-11-14
+2026-11-08,city,Makkah,,9783,524265,Weekly POS report as of 2026-11-14
+2026-11-08,city,Riyadh,,86948,5010426,Weekly POS report as of 2026-11-14
+2026-11-08,city,Tabuk,,4747,237775,Weekly POS report as of 2026-11-14
+2026-11-08,sector,"Apparel, Clothing & Accessories",,12375,1492877,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Bakeries & Pastries,,6829,254915,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Construction & Building Materials,,3744,451432,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Education,,179,107558,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Electronic & Electric Devices,,2063,189556,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Food & Beverages,,60862,2313299,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Furniture & Home Supplies,,3214,477693,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Gas Stations,,18469,1039803,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Health,,10110,844786,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Hotels,,749,229841,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Jewelry,,400,489122,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Laundry Services,,3106,59905,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Others,,40174,1957593,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Professional & Business Services,,12890,575549,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Public Utilities & Services,,1336,81212,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Recreation & Culture,,4235,349285,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Restaurants & Cafés,,63554,1840897,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Telecommunication,,5468,254975,Weekly POS report as of 2026-11-14
+2026-11-08,sector,Transportation,,7616,1016910,Weekly POS report as of 2026-11-14
+2026-11-08,sub_activity,Airlines,Transportation,180,33262,Weekly POS report as of 2026-11-14
+2026-11-08,sub_activity,Auto & Equipment Rentals,Transportation,246,54379,Weekly POS report as of 2026-11-14
+2026-11-08,sub_activity,Books & Stationery,Recreation & Culture,1486,129953,Weekly POS report as of 2026-11-14
+2026-11-08,sub_activity,Freight Transport & Postal & Courier Services,Transportation,343,40029,Weekly POS report as of 2026-11-14
+2026-11-08,sub_activity,Maintenance & Repair of Vehicles,Transportation,3004,253066,Weekly POS report as of 2026-11-14
+2026-11-08,sub_activity,Medical Services,Health,3597,496763,Weekly POS report as of 2026-11-14
+2026-11-08,sub_activity,Others (Transportation),Transportation,1083,87941,Weekly POS report as of 2026-11-14
+2026-11-08,sub_activity,Personal Care,Health,2876,131346,Weekly POS report as of 2026-11-14
+2026-11-08,sub_activity,Pharmacies & Medical Supplies,Health,3637,216677,Weekly POS report as of 2026-11-14
+2026-11-08,sub_activity,Recreation,Recreation & Culture,2749,219332,Weekly POS report as of 2026-11-14
+2026-11-08,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2760,548233,Weekly POS report as of 2026-11-14
+2026-11-08,total,Total,,257375,14027207,Weekly POS report as of 2026-11-14
+2026-11-15,city,Abha,,2703,144495,Weekly POS report as of 2026-12-05
+2026-11-15,city,Al-Khobar,,5091,388346,Weekly POS report as of 2026-12-05
+2026-11-15,city,Buraidah,,5618,371061,Weekly POS report as of 2026-12-05
+2026-11-15,city,Dammam,,9775,672842,Weekly POS report as of 2026-12-05
+2026-11-15,city,Jeddah,,27374,1835915,Weekly POS report as of 2026-12-05
+2026-11-15,city,Madinah,,9354,566305,Weekly POS report as of 2026-12-05
+2026-11-15,city,Makkah,,9373,535162,Weekly POS report as of 2026-12-05
+2026-11-15,city,Riyadh,,82337,4881063,Weekly POS report as of 2026-12-05
+2026-11-15,city,Tabuk,,4211,216596,Weekly POS report as of 2026-12-05
+2026-11-15,sector,"Apparel, Clothing & Accessories",,10987,1291960,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Bakeries & Pastries,,6437,243738,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Construction & Building Materials,,3481,450063,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Education,,159,89864,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Electronic & Electric Devices,,1914,179983,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Food & Beverages,,57137,2111941,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Furniture & Home Supplies,,2973,458665,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Gas Stations,,17358,974190,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Health,,9790,819392,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Hotels,,815,295451,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Jewelry,,458,785673,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Laundry Services,,2873,56043,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Others,,37582,1836909,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Professional & Business Services,,12354,555172,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Public Utilities & Services,,1233,74746,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Recreation & Culture,,3838,345426,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Restaurants & Cafés,,59171,1709945,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Telecommunication,,5408,231734,Weekly POS report as of 2026-12-05
+2026-11-15,sector,Transportation,,7111,991325,Weekly POS report as of 2026-12-05
+2026-11-15,sub_activity,Airlines,Transportation,177,34425,Weekly POS report as of 2026-12-05
+2026-11-15,sub_activity,Auto & Equipment Rentals,Transportation,234,55646,Weekly POS report as of 2026-12-05
+2026-11-15,sub_activity,Books & Stationery,Recreation & Culture,1213,132826,Weekly POS report as of 2026-12-05
+2026-11-15,sub_activity,Freight Transport & Postal & Courier Services,Transportation,319,38071,Weekly POS report as of 2026-12-05
+2026-11-15,sub_activity,Maintenance & Repair of Vehicles,Transportation,2886,247525,Weekly POS report as of 2026-12-05
+2026-11-15,sub_activity,Medical Services,Health,3419,478353,Weekly POS report as of 2026-12-05
+2026-11-15,sub_activity,Others (Transportation),Transportation,1026,83719,Weekly POS report as of 2026-12-05
+2026-11-15,sub_activity,Personal Care,Health,2904,139894,Weekly POS report as of 2026-12-05
+2026-11-15,sub_activity,Pharmacies & Medical Supplies,Health,3467,201146,Weekly POS report as of 2026-12-05
+2026-11-15,sub_activity,Recreation,Recreation & Culture,2626,212601,Weekly POS report as of 2026-12-05
+2026-11-15,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2470,531938,Weekly POS report as of 2026-12-05
+2026-11-15,total,Total,,241081,13502220,Weekly POS report as of 2026-12-05
+2026-11-22,city,Abha,,2740,158284,Weekly POS report as of 2026-12-05
+2026-11-22,city,Al-Khobar,,5389,435908,Weekly POS report as of 2026-12-05
+2026-11-22,city,Buraidah,,6045,434252,Weekly POS report as of 2026-12-05
+2026-11-22,city,Dammam,,9992,719260,Weekly POS report as of 2026-12-05
+2026-11-22,city,Jeddah,,29207,2119948,Weekly POS report as of 2026-12-05
+2026-11-22,city,Madinah,,10571,708876,Weekly POS report as of 2026-12-05
+2026-11-22,city,Makkah,,10183,633575,Weekly POS report as of 2026-12-05
+2026-11-22,city,Riyadh,,86806,5402889,Weekly POS report as of 2026-12-05
+2026-11-22,city,Tabuk,,4444,259928,Weekly POS report as of 2026-12-05
+2026-11-22,sector,"Apparel, Clothing & Accessories",,12394,1519219,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Bakeries & Pastries,,6932,294024,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Construction & Building Materials,,3604,467066,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Education,,112,61962,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Electronic & Electric Devices,,2064,198133,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Food & Beverages,,59484,2536281,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Furniture & Home Supplies,,3287,505908,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Gas Stations,,18165,1060646,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Health,,10507,887937,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Hotels,,1090,380058,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Jewelry,,540,950490,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Laundry Services,,3216,67753,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Others,,40606,2208995,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Professional & Business Services,,13494,637868,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Public Utilities & Services,,1286,81522,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Recreation & Culture,,4198,418277,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Restaurants & Cafés,,62670,2047359,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Telecommunication,,6274,261710,Weekly POS report as of 2026-12-05
+2026-11-22,sector,Transportation,,7722,1068464,Weekly POS report as of 2026-12-05
+2026-11-22,sub_activity,Airlines,Transportation,214,35432,Weekly POS report as of 2026-12-05
+2026-11-22,sub_activity,Auto & Equipment Rentals,Transportation,280,67208,Weekly POS report as of 2026-12-05
+2026-11-22,sub_activity,Books & Stationery,Recreation & Culture,1029,142718,Weekly POS report as of 2026-12-05
+2026-11-22,sub_activity,Freight Transport & Postal & Courier Services,Transportation,345,44521,Weekly POS report as of 2026-12-05
+2026-11-22,sub_activity,Maintenance & Repair of Vehicles,Transportation,3150,272121,Weekly POS report as of 2026-12-05
+2026-11-22,sub_activity,Medical Services,Health,3480,483035,Weekly POS report as of 2026-12-05
+2026-11-22,sub_activity,Others (Transportation),Transportation,1043,85722,Weekly POS report as of 2026-12-05
+2026-11-22,sub_activity,Personal Care,Health,3201,164049,Weekly POS report as of 2026-12-05
+2026-11-22,sub_activity,Pharmacies & Medical Supplies,Health,3826,240854,Weekly POS report as of 2026-12-05
+2026-11-22,sub_activity,Recreation,Recreation & Culture,3169,275559,Weekly POS report as of 2026-12-05
+2026-11-22,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2689,563460,Weekly POS report as of 2026-12-05
+2026-11-22,total,Total,,257645,15653673,Weekly POS report as of 2026-12-05
+2026-11-29,city,Abha,,2975,170838,Weekly POS report as of 2026-12-05
+2026-11-29,city,Al-Khobar,,5536,436283,Weekly POS report as of 2026-12-05
+2026-11-29,city,Buraidah,,6097,420376,Weekly POS report as of 2026-12-05
+2026-11-29,city,Dammam,,10704,767372,Weekly POS report as of 2026-12-05
+2026-11-29,city,Jeddah,,30088,2040588,Weekly POS report as of 2026-12-05
+2026-11-29,city,Madinah,,10275,638708,Weekly POS report as of 2026-12-05
+2026-11-29,city,Makkah,,10402,621253,Weekly POS report as of 2026-12-05
+2026-11-29,city,Riyadh,,91672,5607768,Weekly POS report as of 2026-12-05
+2026-11-29,city,Tabuk,,4929,283093,Weekly POS report as of 2026-12-05
+2026-11-29,sector,"Apparel, Clothing & Accessories",,12673,1482111,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Bakeries & Pastries,,7141,296464,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Construction & Building Materials,,3824,482073,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Education,,194,166506,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Electronic & Electric Devices,,2233,211274,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Food & Beverages,,62828,2813327,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Furniture & Home Supplies,,3508,543216,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Gas Stations,,18315,1063586,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Health,,11210,965852,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Hotels,,864,291721,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Jewelry,,487,633687,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Laundry Services,,3284,69803,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Others,,42446,2341902,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Professional & Business Services,,13918,666186,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Public Utilities & Services,,1407,89844,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Recreation & Culture,,4590,420426,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Restaurants & Cafés,,64943,1967617,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Telecommunication,,6773,294225,Weekly POS report as of 2026-12-05
+2026-11-29,sector,Transportation,,8247,1124314,Weekly POS report as of 2026-12-05
+2026-11-29,sub_activity,Airlines,Transportation,207,42307,Weekly POS report as of 2026-12-05
+2026-11-29,sub_activity,Auto & Equipment Rentals,Transportation,272,68651,Weekly POS report as of 2026-12-05
+2026-11-29,sub_activity,Books & Stationery,Recreation & Culture,1628,155379,Weekly POS report as of 2026-12-05
+2026-11-29,sub_activity,Freight Transport & Postal & Courier Services,Transportation,412,54322,Weekly POS report as of 2026-12-05
+2026-11-29,sub_activity,Maintenance & Repair of Vehicles,Transportation,3266,283464,Weekly POS report as of 2026-12-05
+2026-11-29,sub_activity,Medical Services,Health,3896,550738,Weekly POS report as of 2026-12-05
+2026-11-29,sub_activity,Others (Transportation),Transportation,1171,105277,Weekly POS report as of 2026-12-05
+2026-11-29,sub_activity,Personal Care,Health,3230,155430,Weekly POS report as of 2026-12-05
+2026-11-29,sub_activity,Pharmacies & Medical Supplies,Health,4085,259684,Weekly POS report as of 2026-12-05
+2026-11-29,sub_activity,Recreation,Recreation & Culture,2963,265047,Weekly POS report as of 2026-12-05
+2026-11-29,sub_activity,Trade of Vehicles & Spare Parts,Transportation,2920,570292,Weekly POS report as of 2026-12-05
+2026-11-29,total,Total,,268886,15924134,Weekly POS report as of 2026-12-05
