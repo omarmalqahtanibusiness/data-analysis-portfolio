@@ -1,0 +1,9 @@
+step,rows,note
+raw_rows_both_sheets,1067371,"sheets: Year 2009-2010, Year 2010-2011"
+after_dedup,1033036,34335 exact duplicate rows removed
+non_product_rows_removed,5980,"stock code does not start with 5 digits (postage, fees, adjustments...)"
+product_rows,1027056,
+sales_rows,1003214,"invoice not C, quantity > 0, price > 0"
+returns_rows,17914,"invoice starts with C, quantity < 0"
+other_rows_dropped,5928,zero/negative price or non-C negative quantity
+sales_rows_with_customer_id,776577,used for RFM and cohorts
