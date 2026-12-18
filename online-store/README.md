@@ -22,7 +22,7 @@
 3. **At-risk customers are worth saving.** 684 customers (11.7%) who used to buy often have gone quiet, and they brought 9.6% of revenue.
 4. **Repeat buying is solid.** 42.4% of new customers buy again within 3 months (4,461 customers, first cohort excluded).
 5. **Returns are small but lumpy.** Returns are 3.65% of sales, and the top two are huge orders cancelled almost in full, not a product quality problem.
-6. **Timing.** Sales peak around midday, and there are almost no sales on Saturday. 85.5% of revenue comes from the UK.
+6. **Timing.** Revenue peaks every November at about 7m SAR, roughly double a summer month, ahead of Christmas. Within the day, sales peak around midday, and there are almost no sales on Saturday. 85.5% of revenue comes from the UK.
 
 ## What this means for the store
 
@@ -30,16 +30,16 @@
 - Give Champions early access and a loyalty perk, since a small loss there costs more than any other group.
 - Run a win-back offer for the 684 at-risk customers.
 - Check large orders before shipping, since two cancelled orders drive most of the returns value.
-- Schedule campaigns and emails for late morning on weekdays.
+- Build stock and campaigns from September for the November peak, and send emails late morning on weekdays.
 
 ## Charts
 
 | | |
 |---|---|
-| ![Monthly revenue](charts/1_monthly_revenue.png) | ![Top 10 products](charts/2_top10_products.png) |
-| ![Pareto](charts/3_pareto_curve.png) | ![RFM segments](charts/4_rfm_segments.png) |
-| ![Cohort retention](charts/5_cohort_heatmap.png) | ![Weekday and hour](charts/6_weekday_hour.png) |
-| ![Top returns](charts/7_top5_returns.png) | |
+| ![Monthly revenue](charts/01_monthly_revenue.png) | ![Top 10 products](charts/02_top10_products.png) |
+| ![Pareto](charts/03_pareto_curve.png) | ![RFM segments](charts/04_rfm_segments.png) |
+| ![Cohort retention](charts/05_cohort_heatmap.png) | ![Weekday and hour](charts/06_weekday_hour.png) |
+| ![Top returns](charts/07_top5_returns.png) | |
 
 ## Method
 
