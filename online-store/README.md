@@ -54,6 +54,8 @@
 - Profit uses an assumed 40% margin; the data has no cost figures.
 - December 2011 is a partial month (data ends 9 Dec), so its drop in the monthly chart is not a real decline.
 - Lines without a customer ID count in revenue but not in customer analysis.
+- Revenue is gross sales. The two largest returns (Paper Craft Little Birdie and a ceramic storage jar) were huge orders cancelled almost in full, so those two products rank higher in the product list than their real sales.
+- The store barely trades on Saturdays (30 orders in two years), so Saturday is left out of the timing advice.
 
 ## How to run
 
